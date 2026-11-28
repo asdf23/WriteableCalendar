@@ -1,0 +1,3 @@
+# Preserve iCalendar CRLF bytes and patch context whitespace.
+*.ics -text whitespace=cr-at-eol
+*.patch -whitespace

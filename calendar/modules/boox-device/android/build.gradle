@@ -1,0 +1,24 @@
+apply plugin: 'com.android.library'
+apply plugin: 'expo-module-gradle-plugin'
+
+group = 'expo.modules.booxdevice'
+version = '0.1.0'
+
+android {
+  namespace 'expo.modules.booxdevice'
+  defaultConfig {
+    versionCode 1
+    versionName '0.1.0'
+  }
+  testOptions { unitTests.includeAndroidResources = true }
+}
+
+dependencies {
+  testImplementation 'junit:junit:4.13.2'
+  testImplementation 'org.robolectric:robolectric:4.16.1'
+  implementation 'org.lsposed.hiddenapibypass:hiddenapibypass:6.1'
+  implementation('com.onyx.android.sdk:onyxsdk-pen:1.5.4') {
+    // The pen view uses no permission helper. This dependency pulls in legacy Support libraries.
+    exclude group: 'pub.devrel', module: 'easypermissions'
+  }
+}

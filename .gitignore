@@ -1,0 +1,31 @@
+# Runtime and build output
+**/node_modules/
+**/dist/
+**/.expo/
+calendar/android/
+calendar/ios/
+**/build/
+**/.gradle/
+**/.cxx/
+**/*.tsbuildinfo
+**/__pycache__/
+*.pyc
+.DS_Store
+# Local credentials, deployment manifests and user data
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+**/.data/
+**/*.local
+**/*.local.*
+*.log
+*.ics
+!strokebridge/data/sample.ics
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+local.properties

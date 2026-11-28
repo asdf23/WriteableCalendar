@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Writable Calendar",
+    "slug": "boox-api-calendar",
+    "version": "0.8.4",
+    "icon": "./assets/app-icon.png",
+    "platforms": ["android", "web"],
+    "plugins": ["./plugins/with-boox-maven", "./plugins/with-landscape", "./plugins/with-calendar-intents", "expo-secure-store"],
+    "android": {
+      "package": "com.booxapicalendar.testapp",
+      "versionCode": 13,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app-icon-foreground.png",
+        "backgroundColor": "#ffffff"
+      },
+      "blockedPermissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+        "android.permission.CHANGE_WIFI_STATE",
+        "android.permission.DUMP",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    }
+  }
+}

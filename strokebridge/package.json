@@ -1,0 +1,32 @@
+{
+  "name": "strokebridge",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types server/start.ts",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "test": "node --experimental-strip-types --test tests/*.test.ts tests/*.test.mjs",
+    "demo:reset": "node --experimental-strip-types scripts/reset-demo-events.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "oxlint": "^1.90.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "boox-api-calendar",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android --device",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test scripts/*.test.mjs",
+    "postinstall": "patch-package --error-on-fail"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "expo": "~57.0.24",
+    "expo-dev-client": "~57.0.19",
+    "expo-document-picker": "~57.0.2",
+    "expo-file-system": "~57.0.7",
+    "expo-secure-store": "~57.0.4",
+    "ical.js": "2.2.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-web": "~0.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "patch-package": "8.0.1",
+    "typescript": "~6.0.3"
+  }
+}

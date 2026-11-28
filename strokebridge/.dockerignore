@@ -1,0 +1,29 @@
+# Allowlist: private notes, .env files, calendars, metadata and Git history never
+# enter the build context, even when building from this private working copy.
+**
+!Dockerfile
+!.dockerignore
+!package.json
+!package-lock.json
+!index.html
+!tsconfig*.json
+!vite.config.ts
+!src/
+!src/**
+!server/
+!server/**
+!tests/
+!tests/**
+!public/
+!public/favicon.svg
+
+# These stay excluded even if accidentally placed inside an allowed source tree.
+**/*.ics
+**/*.ICS
+**/.env
+**/.env.*
+**/.data
+**/.git
+**/*.md
+**/*.txt
+**/__pycache__

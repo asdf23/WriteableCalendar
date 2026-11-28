@@ -1,0 +1,17 @@
+/node_modules/
+/.expo/
+/dist/
+/android/
+/ios/
+/modules/*/android/build/
+.gradle/
+.cxx/
+*.tsbuildinfo
+.DS_Store
+
+.env
+.env.*
+.data/
+*.ics
+*.keystore
+*.jks
