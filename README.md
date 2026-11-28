@@ -9,7 +9,7 @@ later. It groups strokes by timing and geometry; **it does not read handwriting*
 
 ## Watch the workflow
 
-- [Part 1 — Writing on the BOOX calendar](https://github.com/user-attachments/assets/264fa3e3-232b-4c91-b4d6-2124d0cb332c)
+- [Part 1 — Writing on the BOOX calendar](https://github.com/user-attachments/assets/cbac89eb-d3e5-46c6-850e-7f9ea514c619)
 - [Part 2 — Reviewing handwriting with StrokeBridge](https://github.com/user-attachments/assets/b7b6407e-b151-4ead-8f24-2c02b09a0db8)
 
 The MP4 demonstrations are included in this repository. Open the links to view
